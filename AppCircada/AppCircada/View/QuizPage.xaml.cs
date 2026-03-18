@@ -28,7 +28,7 @@ public partial class QuizPage : ContentPage, IRecipient<ShellOnNavigatingMessage
                 {
                     ShellNavigatingDeferral token = args.GetDeferral();
 
-                    var abandon = await DisplayAlert("¿Abandonar el Quiz?", "Aun quedan preguntas por responder.", "Seguir respondiendo", "Abandonar");
+                    var abandon = await DisplayAlertAsync("¿Abandonar el Quiz?", "Aun quedan preguntas por responder.", "Seguir respondiendo", "Abandonar");
                     if (abandon)
                     {
                         args.Cancel();
