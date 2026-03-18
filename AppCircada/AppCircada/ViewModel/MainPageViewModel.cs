@@ -5,7 +5,7 @@ public partial class MainPageViewModel : BaseViewModel
 
     public MainPageViewModel()
     {
-        Title = "Circada 2023";
+        Title = "Festival Circada";
     }
 
     [RelayCommand]

@@ -8,7 +8,7 @@
              Style="{StaticResource CircadaContentPage}"
              Title="{Binding Title}">
 
-    <!--Put the Title on the Shield with style-->
+    <!--Put the Title on the Shell with style-->
     <Shell.TitleView>
         <Label Text="{Binding Title}" Style="{StaticResource ShellTitleLabel}"/>
     </Shell.TitleView>
